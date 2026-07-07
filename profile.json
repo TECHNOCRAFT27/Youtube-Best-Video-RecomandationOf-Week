@@ -1,0 +1,34 @@
+{
+  "topics": [
+    "code",
+    "devlog",
+    "storytime",
+    "breakdom",
+    "documentary",
+    "tutorial",
+    "Of course",
+    "game dev",
+    "godot",
+    "minecraft",
+    "news",
+    "Artificial Intelligence",
+    "Machine learning",
+    "New framework",
+    "agentic AI and generative AI"
+  ],
+  "preferred_channels": [],
+  "min_views": 700000,
+  "max_views": 100000000,
+  "min_duration_sec": 360,
+  "max_duration_sec": 86400,
+  "max_results": 15,
+  "published_within_days": 365,
+  "weights": {
+    "comment_rate": 5.0,
+    "thread_depth": 5.0,
+    "creator_reply": 3.0,
+    "share_rate": 3.0,
+    "like_rate": 0.5,
+    "retention": 3.0
+  }
+}

@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# API keys (never commit these)
+.env
+
+# Generated exports
+*.json
+!.env.example
+!profile.json
+.topic_history.json

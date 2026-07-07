@@ -1,0 +1,16 @@
+[project]
+name = "youtube-best-video-recomandationof-week"
+version = "0.3.0"
+description = "YouTube recommendation engine — ranks videos by engagement depth, not popularity"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "google-api-python-client>=2.198.0",
+    "python-dotenv>=1.2.0",
+    "youtube-transcript-api>=1.2.0",
+    "rich>=15.0.0",
+    "questionary>=2.1.0",
+]
+
+[project.scripts]
+yt-recommend = "main:main"
