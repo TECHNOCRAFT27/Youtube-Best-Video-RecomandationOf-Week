@@ -1,5 +1,9 @@
 # yt-recommend
 
+<video controls src="screenrecording-2026-07-07_14-37-44.mp4" title="Title"></video>
+
+
+
 Find videos YouTube's algorithm hides — ranked by **real engagement**, not popularity.
 
 YouTube optimises for watch time and CTR. This tool ranks by **comment depth**, **discussion quality**, **creator-audience interaction**, and signals that measure whether a video is *meaningful*, not just viral.
