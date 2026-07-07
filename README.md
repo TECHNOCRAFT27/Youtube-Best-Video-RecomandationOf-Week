@@ -1,7 +1,9 @@
 # yt-recommend
 
-<video controls src="screenrecording-2026-07-07_14-37-44.mp4" title="Title"></video>
-
+demo
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
 
 
 Find videos YouTube's algorithm hides — ranked by **real engagement**, not popularity.
